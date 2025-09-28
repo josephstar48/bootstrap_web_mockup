@@ -1,0 +1,14 @@
+/* Footer links */
+footer a {
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+footer a:hover {
+  color: #ffc107; /* gold hover */
+}
+
+footer a.active {
+  font-weight: bold;
+  color: #ffc107 !important; /* gold for active page */
+}
